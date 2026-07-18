@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speech to Text</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <h1 class="nav-title">Speech to Text</h1>
+        </nav>
+
+        <main class="main-content">
+            <div class="app-card">
+                <div class="language-section">
+                    <label for="language" class="language-label">Select Language:</label>
+                    <select id="language" class="language-select">
+                        <option value="en-US">English (US)</option>
+                        <option value="en-GB">English (UK)</option>
+                        <option value="es-ES">Spanish (Spain)</option>
+                        <option value="fr-FR">French</option>
+                        <option value="de-DE">German</option>
+                        <option value="it-IT">Italian</option>
+                        <option value="pt-BR">Portuguese (Brazil)</option>
+                        <option value="ru-RU">Russian</option>
+                        <option value="ja-JP">Japanese</option>
+                        <option value="ko-KR">Korean</option>
+                        <option value="zh-CN">Chinese (Simplified)</option>
+                        <option value="hi-IN">Hindi</option>
+                        <option value="ar-SA">Arabic</option>
+                    </select>
+                </div>
+
+                <div class="recording-controls">
+                    <button id="recordButton" class="record-button">
+                        ⏺
+                    </button>
+                    <div class="recording-status">
+                        <span id="statusText">Click to start recording</span>
+                        <div id="soundWave" class="sound-wave">
+                            <div class="wave-bar"></div>
+                            <div class="wave-bar"></div>
+                            <div class="wave-bar"></div>
+                            <div class="wave-bar"></div>
+                            <div class="wave-bar"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="messageArea"></div>
+
+                <div class="text-section">
+                    <textarea id="transcript" class="text-area" 
+                              placeholder="Your speech will appear here..." 
+                              readonly></textarea>
+                </div>
+
+                <div class="action-buttons">
+                    <button id="downloadButton" class="action-btn download-btn">
+                        💾 Download Text
+                    </button>
+                    <button id="clearButton" class="action-btn clear-btn">
+                        🗑️ Clear Text
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Speech to Text Converter</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
