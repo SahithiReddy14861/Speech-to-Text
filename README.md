@@ -58,7 +58,3 @@ Speech-to-Text/
 - [ ] Add pause/resume functionality
 - [ ] Add copy-to-clipboard button
 - [ ] Deploy live demo (GitHub Pages) and link it here
-
-## License
-
-This project is open source and available for personal or educational use.
